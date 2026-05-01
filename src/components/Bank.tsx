@@ -2,15 +2,15 @@ import {memo} from "react";
 
 interface Props {
     info: {
-        current: {name: string}
+        name: string
     }
 }
 
 const Bank = ({info}: Props) => {
-    console.log(`Rendered Bank component with info: ${info.current.name}`)
+    console.log(`Rendered Bank component with info: ${info.name}`)
 
     return (
-        <h1 className={'font-bold text-8xl text-[gold]'}>Iron Bank of {info.current.name}</h1>
+        <h1 className={'font-bold text-8xl text-[gold]'}>Iron Bank of {info.name}</h1>
     );
 };
 
